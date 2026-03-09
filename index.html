@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Harmanpreet Bhatti - Data Engineer building end-to-end data pipelines, cloud data platforms, and AI-augmented analytics solutions."
+    />
+    <title>Harmanpreet Bhatti | Data Engineer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="#home">HB</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+        <nav id="mainNav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <p class="eyebrow">DATA ENGINEER</p>
+        <h1>Harmanpreet Bhatti</h1>
+        <p class="subtitle">
+          End-to-End Pipelines | Cloud Data Platforms | AI-Augmented Data Systems
+        </p>
+        <p class="summary">
+          Data Engineer with 8+ years designing production-grade data pipelines,
+          orchestrating cloud data ecosystems, and delivering clean, reliable data for
+          analytics and machine learning.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">Let’s Connect</a>
+          <a class="btn btn-ghost" href="#projects">View Projects</a>
+        </div>
+      </section>
+
+      <section class="section container" id="about">
+        <h2>About Me</h2>
+        <p>
+          I build data systems that are reliable, scalable, and business-ready. My work
+          spans ingestion, transformation, testing, deployment, and production support.
+          I’ve delivered high-impact analytics for leasing, finance, and risk teams,
+          with a strong focus on automation and measurable business outcomes.
+        </p>
+        <div class="quick-facts">
+          <div><strong>Email:</strong> hpsbhatti@gmail.com</div>
+          <div><strong>Phone:</strong> +1-365-994-3879</div>
+          <div><strong>Location:</strong> Brampton, ON, Canada</div>
+          <div><strong>LinkedIn:</strong> <a href="#">Add your profile URL</a></div>
+        </div>
+      </section>
+
+      <section class="section container" id="projects">
+        <h2>Key Projects</h2>
+        <div class="grid two-col">
+          <article class="card">
+            <h3>Financial Data Pipeline for Leasing Analytics</h3>
+            <p class="stack">Snowflake, Python, SQL, Power BI</p>
+            <ul>
+              <li>
+                Built end-to-end ETL pipelines consolidating data for a $500M+ lease
+                portfolio into Snowflake.
+              </li>
+              <li>
+                Designed data models integrating multiple financial and leasing systems.
+              </li>
+              <li>
+                Developed 20+ Power BI dashboards for valuation, delinquency, payments,
+                and risk exposure.
+              </li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Risk Rating Engine Implementation</h3>
+            <p class="stack">SQL, Python, Snowflake</p>
+            <ul>
+              <li>
+                Implemented a production risk rating engine for PD and LGD using
+                logistic-regression-based formulas.
+              </li>
+              <li>
+                Built range-based lookup logic for automated risk scoring.
+              </li>
+              <li>
+                Processed 10,000+ monthly lease applications for near real-time
+                underwriting decisions.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="experience">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <h3>Data Analytics Engineer</h3>
+            <p class="meta">Bennington Financial Corp. (EQ Bank) | Dec 2021 – Present</p>
+            <ul>
+              <li>Built AI Copilot prototype for credit document validation, reducing manual review by 70%.</li>
+              <li>Delivered real-time BI solutions that improved decision-making velocity by 40%.</li>
+              <li>Reduced report runtime from 15 minutes to under 2 minutes via SQL optimization.</li>
+              <li>Led migration of 50+ SSRS reports to Power BI.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <h3>Data Solution Specialist</h3>
+            <p class="meta">Logical Outcomes | Jan 2021 – Dec 2021</p>
+            <ul>
+              <li>Integrated SQL, Azure, Excel, and API data into unified reporting platforms.</li>
+              <li>Engineered ETL pipelines with 99.5% synchronization reliability.</li>
+              <li>Automated workflows with Power Automate, reducing manual tasks by 70%.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <h3>Senior Developer</h3>
+            <p class="meta">PwC (Tamm, Abu Dhabi Digital Authority) | Sep 2019 – Jan 2021</p>
+            <ul>
+              <li>Built data APIs and backend integrations for 50+ municipal KPIs.</li>
+              <li>Automated SQL validations and improved reporting data quality.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <h3>Developer</h3>
+            <p class="meta">Iken Personics | May 2017 – Aug 2019</p>
+            <ul>
+              <li>Built NodeJS-based data collection and transformation pipelines.</li>
+              <li>Improved dataset reliability by 30% through quality-focused collaboration.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="skills">
+        <h2>Skills</h2>
+        <div class="chips">
+          <span>Snowflake</span><span>BigQuery</span><span>dbt</span><span>SQL</span>
+          <span>Python</span><span>JavaScript</span><span>Power BI</span><span>SSRS</span>
+          <span>Tableau</span><span>Looker</span><span>ETL/ELT</span><span>Data Modeling</span>
+          <span>RAG</span><span>LangChain</span><span>LangGraph</span><span>JIRA</span>
+          <span>Confluence</span><span>Git</span><span>Agile</span>
+        </div>
+      </section>
+
+      <section class="section container" id="education">
+        <h2>Education</h2>
+        <div class="grid two-col">
+          <article class="card">
+            <h3>MBA, IT and Operations</h3>
+            <p>FORE School of Management (WES Verified)</p>
+          </article>
+          <article class="card">
+            <h3>B.Tech, Engineering</h3>
+            <p>Dronacharya College of Engineering (WES Verified)</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="contact">
+        <h2>Contact</h2>
+        <p>
+          I’m open to data engineering and analytics opportunities. If you’re building
+          something meaningful with data, let’s talk.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:hpsbhatti@gmail.com">hpsbhatti@gmail.com</a>
+          <a href="tel:+13659943879">+1 (365) 994-3879</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Harmanpreet Bhatti. Built with clean code and strong coffee.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
